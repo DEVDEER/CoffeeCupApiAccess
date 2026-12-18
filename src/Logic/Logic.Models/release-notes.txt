@@ -1,4 +1,5 @@
 ﻿- Breaking: No support for .NET 6 anymore.
+- Breaking: Project.BudgetHours is `double` now (instead of `int`) to support fractional budget hours.
 - Support for .NET 10
 - User.TimeEntryBackgroundColor is nullable now.
 - Added State for project model.

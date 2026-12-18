@@ -24,6 +24,6 @@ You can find us online:
 [![GitHub](https://img.shields.io/badge/GitHub-devdeer-1E2044?style=for-the-badge&logo=github)](https://github.com/devdeer)
 ![GitHub Org's stars](https://img.shields.io/github/stars/devdeer?style=for-the-badge&color=dfb043)
 
-[![YouTube](https://img.shields.io/badge/YouTube-Real_Coding_Freaks-7CC3CD?style=for-the-badge&logo=youtube&logoColor=white)](https://m.youtube.com/@real-codingfreaks)
-![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRc_zRmw1Lql59cAqT85cmA?style=for-the-badge&color=FC0434)
-![YouTube Channel Views](https://img.shields.io/youtube/channel/views/UCRc_zRmw1Lql59cAqT85cmA?style=for-the-badge&color=FC0434)
+[![YouTube](https://img.shields.io/badge/YouTube-Devdeer-7FBDFA?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DEVDEER-STORIES)
+
+[![YouTube](https://img.shields.io/badge/YouTube-Real_Coding_Freaks-373E48?style=for-the-badge&logo=youtube&logoColor=white)](https://m.youtube.com/@real-codingfreaks)
