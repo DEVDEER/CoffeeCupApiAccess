@@ -35,7 +35,7 @@
         /// The amount of hours available for this project.
         /// </summary>
         [JsonPropertyName("budgetHours")]
-        public int BudgetHours { get; set; }
+        public double BudgetHours { get; set; }
 
         /// <summary>
         /// The id of the client.
