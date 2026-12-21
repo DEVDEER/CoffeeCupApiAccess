@@ -199,6 +199,17 @@
         }
 
         /// <summary>
+        /// Simple null-check for <see cref="CoffeeCupAccess.GetProjectsAsync" />.
+        /// </summary>
+        [Test]
+        public async Task GetProjects_RetrievesNotNull()
+        {
+            Assert.That(ApiAccess, Is.Not.Null, "Logic not initialized");
+            var result = await ApiAccess.GetProjectsAsync();
+            Assert.That(result, Is.Not.Null);
+        }
+
+        /// <summary>
         /// Reads the values from the settings.json file if it exists.
         /// </summary>
         [OneTimeSetUp]
