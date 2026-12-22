@@ -15,4 +15,7 @@
         <PackageReference Include="devdeer.Libraries.Utilities" />
         <PackageReference Include="Microsoft.Extensions.Http" />
     </ItemGroup>
+    <ItemGroup>
+        <InternalsVisibleTo Include="CoffeeCupApiAccess.Tests.Logic.Core" />
+    </ItemGroup>
 </Project>
