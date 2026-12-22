@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <Import Project="$(MSBuildThisFileDirectory)../../Base.props"/>
     <PropertyGroup>
-        <Version>3.3.0</Version>
+        <Version>3.3.1</Version>
         <RootNamespace>devdeer.CoffeeCupApiAccess.Logic.Core</RootNamespace>
         <AssemblyName>CoffeeCupApiAccess.Logic.Core</AssemblyName>
         <PackageId>devdeer.CoffeeCupApiAccess</PackageId>
@@ -14,5 +14,8 @@
         <PackageReference Include="devdeer.CoffeeCupModels" />
         <PackageReference Include="devdeer.Libraries.Utilities" />
         <PackageReference Include="Microsoft.Extensions.Http" />
+    </ItemGroup>
+    <ItemGroup>
+        <InternalsVisibleTo Include="CoffeeCupApiAccess.Tests.Logic.Core" />
     </ItemGroup>
 </Project>

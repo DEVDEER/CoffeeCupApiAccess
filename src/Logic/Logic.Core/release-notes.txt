@@ -4,3 +4,4 @@
 - .NET 10 is supported
 - Project endpoints are delivering state now.
 - Added methods for getting expenses and expense categories.
+- Fractional numbers are now rounded for int properties instead of being deserialized as 0.
