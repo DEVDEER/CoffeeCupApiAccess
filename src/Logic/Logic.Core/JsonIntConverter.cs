@@ -16,7 +16,7 @@
         /// <inheritdoc />
         public override int Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
         {
-            return NumberHelper.TryReadInt32(ref reader, out var value) ? value : 0;
+            return reader.TryGetRoundedInt32(out var value) ? value : 0;
         }
 
         /// <inheritdoc />
